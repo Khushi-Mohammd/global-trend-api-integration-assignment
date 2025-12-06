@@ -1,0 +1,67 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency managers
+.pnp/
+.pnp.js
+.npm/
+
+# Environment files (sensitive)
+.env
+.env.*.local
+.env.local
+.env.test
+.env.production
+
+# Build / output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.vercel/
+.cache/
+.parcel-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+nyc_output/
+lcov-report/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Misc/temp
+tmp/
+temp/
+*.swp
+.history
+
+# Optional: lockfiles (uncomment to ignore)
+# yarn.lock
+# pnpm-lock.yaml
